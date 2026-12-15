@@ -15,11 +15,7 @@ RUN apt-get update && apt-get install -y \
     bcmath \
     intl \
     zip \
-    dom \
-    simplexml \
-    xml \
-    xmlreader \
-    xmlwriter \
+    && docker-php-ext-install dom \
     && rm -rf /var/lib/apt/lists/*
 
 COPY --from=composer:2 /usr/bin/composer /usr/bin/composer

@@ -23,3 +23,11 @@ mobileLinks.forEach((link) => {
 window.addEventListener('resize', () => {
     if (window.innerWidth >= 1024) setMenuState(false);
 });
+
+const initialSection = document.body.dataset.initialSection;
+
+if (initialSection) {
+    window.requestAnimationFrame(() => {
+        document.getElementById(initialSection)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+}

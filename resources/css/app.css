@@ -110,6 +110,19 @@ body {
     50% { transform: rotate(2deg) translateY(-8px); }
 }
 
+[dir="rtl"] {
+    font-family: "Noto Sans Arabic", "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+[dir="rtl"] {
+    text-align: start;
+}
+
+[dir="rtl"] .nav-link::after {
+    right: 0;
+    left: 0;
+}
+
 @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after {
         scroll-behavior: auto !important;
