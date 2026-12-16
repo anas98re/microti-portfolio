@@ -163,7 +163,71 @@
         <div class="pointer-events-none absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-white/10 to-transparent" aria-hidden="true"></div>
     </div>
 
-    <section id="about" class="sr-only"><h2>{{ __('messages.sections.about') }}</h2></section>
+    <section id="about" class="relative overflow-hidden border-t border-white/[0.07] bg-[#090C0B] px-5 py-20 sm:px-8 sm:py-24 lg:px-12 lg:py-28 xl:px-16" aria-labelledby="about-heading">
+        <div class="pointer-events-none absolute -left-40 top-1/4 h-[420px] w-[420px] rounded-full bg-[radial-gradient(circle,rgba(22,160,133,0.055),transparent_70%)]" aria-hidden="true"></div>
+        <div class="relative mx-auto grid max-w-[1440px] items-center gap-14 lg:grid-cols-[1fr_0.92fr] lg:gap-16 xl:gap-24">
+            <div class="relative z-10 max-w-[660px]">
+                <div class="mb-6 flex items-center gap-3">
+                    <span class="h-px w-8 bg-[#16A085]" aria-hidden="true"></span>
+                    <p class="text-[10px] font-semibold uppercase tracking-[0.28em] text-[#A4B5AF] sm:text-[11px]">{{ __('messages.about.eyebrow') }}</p>
+                </div>
+                <h2 id="about-heading" class="max-w-[640px] text-[clamp(2.4rem,4.6vw,4.8rem)] font-medium leading-[1.03] tracking-[-0.05em] text-[#F3F5F4]">
+                    {{ __('messages.about.heading') }}
+                </h2>
+                <div class="mt-7 space-y-4 text-[15px] leading-7 text-[#A5ADA9] sm:text-[16px] sm:leading-8">
+                    <p>{{ __('messages.about.paragraph_one') }}</p>
+                    <p>{{ __('messages.about.paragraph_two') }}</p>
+                </div>
+                <div class="mt-9 border-s border-[#16A085]/50 ps-5 sm:ps-6">
+                    <p class="mb-2 text-[10px] font-semibold uppercase tracking-[0.24em] text-[#16A085]">{{ __('messages.about.approach_label') }}</p>
+                    <p class="max-w-[590px] text-[14px] leading-7 text-[#D1D7D4] sm:text-[15px]">{{ __('messages.about.approach') }}</p>
+                </div>
+            </div>
+
+            <div class="relative mx-auto w-full max-w-[560px]" role="img" aria-label="{{ __('messages.about.visual_label') }}">
+                <div class="about-visual relative aspect-[1.08] overflow-hidden rounded-xl border border-white/[0.08] bg-[#0D1110]">
+                    <div class="about-visual-grid pointer-events-none absolute inset-0 opacity-60" aria-hidden="true"></div>
+                    <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_50%_45%,rgba(22,160,133,0.11),transparent_58%)]" aria-hidden="true"></div>
+                    <svg viewBox="0 0 560 520" class="absolute inset-0 h-full w-full" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <defs>
+                            <linearGradient id="about-metal" x1="150" y1="130" x2="410" y2="390" gradientUnits="userSpaceOnUse"><stop stop-color="#39413D"/><stop offset=".52" stop-color="#171D1A"/><stop offset="1" stop-color="#0A0E0D"/></linearGradient>
+                            <linearGradient id="about-edge" x1="160" y1="130" x2="390" y2="360" gradientUnits="userSpaceOnUse"><stop stop-color="#D5E0DB" stop-opacity=".6"/><stop offset="1" stop-color="#16A085" stop-opacity=".25"/></linearGradient>
+                        </defs>
+                        <circle cx="280" cy="250" r="158" stroke="#FFFFFF" stroke-opacity=".07"/>
+                        <circle cx="280" cy="250" r="119" stroke="#16A085" stroke-opacity=".16" stroke-dasharray="3 8"/>
+                        <g class="about-orbit">
+                            <path d="m155 170 125-73 125 73v144l-125 72-125-72V170Z" fill="url(#about-metal)" stroke="url(#about-edge)" stroke-width="1.5"/>
+                            <path d="m155 170 125 73 125-73M280 243v143" stroke="#D7E1DC" stroke-opacity=".24"/>
+                            <path d="m205 159 75-44 75 44-75 44-75-44Z" fill="#111715" stroke="#16A085" stroke-opacity=".6"/>
+                            <path d="m205 159 75 44v83l-75-44v-83ZM355 159l-75 44v83l75-44v-83Z" fill="#121816" stroke="#D7E1DC" stroke-opacity=".25"/>
+                            <path d="m231 159 49-29 49 29-49 29-49-29Z" fill="#26312C" stroke="#E1E9E5" stroke-opacity=".35"/>
+                            <circle cx="280" cy="159" r="5" fill="#16A085"/>
+                        </g>
+                        <path d="M115 276h48m234 0h48M280 67V48" stroke="#16A085" stroke-opacity=".5" stroke-dasharray="3 6"/>
+                        <circle cx="112" cy="276" r="4" fill="#16A085"/><circle cx="448" cy="276" r="4" fill="#16A085"/><circle cx="280" cy="45" r="4" fill="#16A085"/>
+                    </svg>
+
+                    <div class="absolute start-[5%] top-[48%] rounded-md border border-white/[0.09] bg-[#101513]/90 px-3 py-2 backdrop-blur-md sm:px-4">
+                        <span class="block text-[8px] font-semibold uppercase tracking-[0.2em] text-[#AAB6B0] sm:text-[9px]">{{ __('messages.about.visual_node_product') }}</span>
+                        <span class="mt-1 block h-px w-7 bg-[#16A085]/70" aria-hidden="true"></span>
+                    </div>
+                    <div class="absolute end-[5%] top-[48%] rounded-md border border-white/[0.09] bg-[#101513]/90 px-3 py-2 backdrop-blur-md sm:px-4">
+                        <span class="block text-[8px] font-semibold uppercase tracking-[0.2em] text-[#AAB6B0] sm:text-[9px]">{{ __('messages.about.visual_node_systems') }}</span>
+                        <span class="mt-1 block h-px w-7 bg-[#16A085]/70" aria-hidden="true"></span>
+                    </div>
+                    <div class="absolute start-1/2 top-[9%] -translate-x-1/2 rounded-md border border-white/[0.09] bg-[#101513]/90 px-3 py-2 backdrop-blur-md">
+                        <span class="text-[8px] font-semibold uppercase tracking-[0.2em] text-[#AAB6B0] sm:text-[9px]">{{ __('messages.about.visual_node_scale') }}</span>
+                    </div>
+
+                    <div class="absolute inset-x-0 bottom-0 flex items-center justify-between border-t border-white/[0.07] bg-[#090C0B]/85 px-4 py-3 backdrop-blur-md sm:px-6 sm:py-4">
+                        <span class="text-[9px] font-semibold uppercase tracking-[0.17em] text-white/55 sm:text-[10px]">{{ __('messages.about.visual_caption') }}</span>
+                        <span class="h-1.5 w-1.5 rounded-full bg-[#16A085] shadow-[0_0_10px_rgba(22,160,133,0.55)]" aria-hidden="true"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <section id="services" class="relative border-t border-white/[0.07] bg-[#0B0E0C] px-5 py-20 sm:px-8 sm:py-24 lg:px-12 lg:py-28 xl:px-16" aria-labelledby="services-heading">
         <div class="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#16A085]/20 to-transparent" aria-hidden="true"></div>
         <div class="mx-auto max-w-[1440px]">
